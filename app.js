@@ -138,6 +138,5 @@ motion.addEventListener("click", () => {
 
 systemMotion.addEventListener("change", updateMotion);
 window.addEventListener("hashchange", () => openLocation({ focus: true }));
-document.querySelector("#print-portfolio").addEventListener("click", () => window.print());
 updateMotion();
 openLocation();
